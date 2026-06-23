@@ -1,10 +1,10 @@
-package org.example;
-import org.example.agregacion.Equipo;
-import org.example.agregacion.Jugador;
-import org.example.asociacion.Curso;
-import org.example.asociacion.Profesor;
-import org.example.composicion.Casa;
-import org.example.composicion.Habitacion;
+package org.isitaduque;
+import org.isitaduque.agregacion.Equipo;
+import org.isitaduque.agregacion.Jugador;
+import org.isitaduque.asociacion.Curso;
+import org.isitaduque.asociacion.Profesor;
+import org.isitaduque.composicion.Casa;
+import org.isitaduque.composicion.Habitacion;
 
 public class Main {
     public static void main(String[] args) {

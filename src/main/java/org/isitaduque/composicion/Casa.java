@@ -1,4 +1,4 @@
-package org.example.composicion;
+package org.isitaduque.composicion;
 
 public class Casa {
     private String adress;

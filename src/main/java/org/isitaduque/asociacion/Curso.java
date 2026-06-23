@@ -1,4 +1,4 @@
-package org.example.asociacion;
+package org.isitaduque.asociacion;
 
 public class Curso {
 

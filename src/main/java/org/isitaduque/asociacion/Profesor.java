@@ -1,4 +1,4 @@
-package org.example.asociacion;
+package org.isitaduque.asociacion;
 import java.util.ArrayList;
 import java.util.List;
 

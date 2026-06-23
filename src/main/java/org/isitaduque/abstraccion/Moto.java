@@ -1,4 +1,4 @@
-package org.example.abstraccion;
+package org.isitaduque.abstraccion;
 
 public class Moto extends Vehiculo{
     int cylindercapacity;

@@ -1,4 +1,4 @@
-package org.example.composicion;
+package org.isitaduque.composicion;
 
 public class Habitacion {
     private int num;

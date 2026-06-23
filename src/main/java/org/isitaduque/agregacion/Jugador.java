@@ -1,4 +1,4 @@
-package org.example.agregacion;
+package org.isitaduque.agregacion;
 
 public class Jugador {
     private String name;

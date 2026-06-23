@@ -1,4 +1,4 @@
-package org.example.agregacion;
+package org.isitaduque.agregacion;
 import java.util.List;
 import java.util.ArrayList;
 
