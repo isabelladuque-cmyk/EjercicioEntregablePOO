@@ -1,9 +1,8 @@
 package org.example;
-import org.example.abstraccion.Carro;
-import org.example.abstraccion.Vehiculo;
-import org.example.abstraccion.Moto;
 import org.example.agregacion.Equipo;
 import org.example.agregacion.Jugador;
+import org.example.asociacion.Curso;
+import org.example.asociacion.Profesor;
 import org.example.composicion.Casa;
 import org.example.composicion.Habitacion;
 
@@ -23,16 +22,17 @@ public class Main {
         jugador1.play();
         System.out.println();
 
-        //Abstracción
-        System.out.println("Abstraccion");
-        Carro miCarro = new Carro("Toyota", "Corolla", 4, 4, 5);
-        miCarro.start();
-        miCarro.drive();
-        System.out.println();
-        Moto miMoto = new Moto("Yamaha", "R1", 1000, 2);
-        miMoto.start();
-        miMoto.accelerate();
-        miMoto.turnOff();
-    }
+        //asociacion
+        System.out.println("Asociacion");
+        Profesor profesor1 = new Profesor("Simon", "Anilisi de datos");
 
+        Curso curso1 = new Curso("Estructura", "12");
+        Curso curso2 = new Curso("Tecnicas", "23");
+
+        profesor1.addCurso(curso1);
+        profesor1.addCurso(curso2);
+        profesor1.teach();
+        curso1.startClass();
+        curso2.startClass();
+    }
 }
